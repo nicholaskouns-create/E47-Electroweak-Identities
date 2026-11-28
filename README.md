@@ -192,4 +192,6 @@ Pair exchange gives the gauge subgroup. Choosing the exterior-square matter modu
 - [Kiliani](https://github.com/nicholaskouns-create/Kiliani) — Critical dossier of the Passiones of St Kilian and the Killion–Kouns family archive
 
 Root site: [nicholaskouns-create.github.io](https://nicholaskouns-create.github.io/).
+
+Catalogues: [Public App Index](https://gem-sunny-beacon-mountain.grok.me/) · [Instruments](https://nicholaskouns-create.github.io/instruments/) · [E47 Identity bulletin](https://nicholaskouns-create.github.io/e47-identity/).
 <!-- E47-RELATED-REPOS:END -->
