@@ -1,3 +1,6 @@
+<!-- E47-FORMAL-AUDIT-20261202 -->
+> **[Lean 4 × Coq/Rocq Formal Proof Audit · 2026-12-02](https://nicholaskouns-create.github.io/Identity/site/proof/lean-coq/#audit-20261202)** — [Timestamped full Unicode white paper, source inventory, diagrams and compiler-evidence boundaries](https://github.com/nicholaskouns-create/Identity/blob/main/docs/FORMAL_PROOF_ATLAS.md). Maintained in Identity as one shared audit; local formal sources remain independent.
+
 > ⚛️ **[E₄₇ Φ₄ LIVE QUANTUM CIRCUIT](https://nicholaskouns-create.github.io/qsvt-phi4/)** · [250D QSP / 500D LCU full interactive diagram](https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/qsvt-phi4-circuit/) · [First-principles formalism and 14-check NumPy certificate](https://github.com/nicholaskouns-create/E47-Kartekeya/tree/main/research/e47/qsp_phi4). Cross-repository research link; not an independent validation in this repository.
 
 # E47 Electroweak Identities
