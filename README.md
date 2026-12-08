@@ -111,7 +111,7 @@ Deposited look-elsewhere audit, reproducible here and run in CI ([source](audit/
 |---|---:|---|
 | flexible template, log-uniform targets | $\approx 0.043$ | how often random targets fit as well under the same grammar |
 | flexible template, linear targets | $\approx 0.012$ | the same, with linear mantissas |
-| global DAG, random atoms | $<1.8\times10^{-5}$ (0 of 163,345) | atom choice, conditional on the formulas as chosen |
+| global DAG, random atoms | $<1.84\times10^{-5}$ (95% upper bound; 0 of 163,345) | atom choice, conditional on the formulas as chosen |
 
 Supplemental matched-form audit, certified executed, not deposited as raw draws:
 
@@ -175,7 +175,7 @@ A mathematical three-stage alignment → binding → commitment map (𝒪=A∘B�
 
 [Gauge and matter derivation](https://nicholaskouns-create.github.io/E47-Electroweak-Identities/standard-model/) · [Runnable Python validation](standard-model/validate.py) · [Read the page source](standard-model/index.html)
 
-Pair exchange gives the gauge subgroup. Choosing the exterior-square matter module recovers one generation’s gauge representations. The page includes the assumptions, anomaly sums, Yukawa charge checks, and executed Python output.
+Pair exchange gives the gauge subgroup. Choosing the exterior-square matter module recovers one generation’s gauge representations. The page includes the assumptions, anomaly sums, Yukawa charge checks, and executed Python output. On 2026-12-08, the exact checked-in validator (Git blob `4c37efd022367baaf7da04740537c3bc90e39e1c`) was independently executed: 13/13 checks passed, including five vanishing anomaly sums, even weak-doublet parity, and three vanishing Yukawa charge sums. The validator now runs in [repository CI](https://github.com/nicholaskouns-create/E47-Electroweak-Identities/actions/workflows/ci.yml).
 
 <!-- E47-RELATED-REPOS:BEGIN -->
 ## Related E47 repositories

@@ -20,4 +20,6 @@ jobs:
       - run: python -m pip install pytest numpy
       - run: python src/e47_electroweak_identities.py
       - run: python -m pytest -q
+      - name: Exact E47 gauge and matter identities
+        run: python standard-model/validate.py
       - run: python audit/e47_mass_ladder_look_elsewhere_audit.py
